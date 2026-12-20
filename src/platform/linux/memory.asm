@@ -35,3 +35,5 @@ platform__unmap:
 .invalid:
     mov rax, -22
     ret
+
+section .note.GNU-stack noalloc noexec nowrite progbits

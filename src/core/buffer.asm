@@ -287,3 +287,5 @@ buffer__clear:
 .invalid:
     mov eax, BUFFER_INVALID
     ret
+
+section .note.GNU-stack noalloc noexec nowrite progbits

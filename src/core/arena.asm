@@ -128,3 +128,5 @@ arena__destroy:
 .invalid:
     mov eax, ARENA_INVALID
     ret
+
+section .note.GNU-stack noalloc noexec nowrite progbits

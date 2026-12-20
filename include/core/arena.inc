@@ -1,0 +1,11 @@
+%define ARENA_BASE 0
+%define ARENA_CAPACITY 8
+%define ARENA_USED 16
+%define ARENA_LAST_ERROR 24
+%define ARENA_SIZE 32
+
+%define ARENA_OK 0
+%define ARENA_INVALID 1
+%define ARENA_SYSTEM_ERROR 2
+
+%define ARENA_MAX_ALIGNMENT 4096
